@@ -1,0 +1,33 @@
+# Smart Reading Glasses Dependencies
+# Targeted for Raspberry Pi OS (Debian bookworm) on Raspberry Pi 5
+
+numpy>=1.24.0,<2.0.0
+opencv-python-headless>=4.8.0.76
+pytesseract>=0.3.10
+paddleocr>=2.7.3
+shapely
+scikit-image
+imgaug
+lmdb
+
+# Audio Capture & Whisper STT
+sounddevice>=0.4.6
+soundfile>=0.12.1
+pyaudio>=0.2.13
+faster-whisper>=1.0.0
+
+# Piper TTS wrapper (Can also use system piper binary)
+piper-phonemize>=1.1.0
+
+# Edge AI Engines & Models
+onnx>=1.14.0
+onnxruntime>=1.16.0
+ultralytics>=8.3.0  # YOLOv11
+huggingface-hub>=0.19.0
+tokenizers>=0.14.0
+
+# Hardware & System Utilities
+gpiozero>=2.0
+PyYAML>=6.0.1
+pillow>=10.0.0
+gdown>=4.7.1

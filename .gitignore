@@ -1,0 +1,31 @@
+# Python byte code & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Model Files & Binary Weights (Downloaded via setup.sh)
+models/*.onnx
+models/*.json
+models/llava/
+core/piper/piper
+core/piper/piper.exe
+
+# Temporary Audio Output & Logs
+temp_audio/*.wav
+temp_audio/
+*.log
+
+# IDE & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Zip distribution packages
+*.zip
